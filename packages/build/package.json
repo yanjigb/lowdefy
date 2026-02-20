@@ -59,7 +59,7 @@
     "@lowdefy/nunjucks": "4.4.0",
     "@lowdefy/operators": "4.4.0",
     "@lowdefy/operators-js": "4.4.0",
-    "ajv": "8.12.0",
+    "ajv": "8.18.0",
     "json5": "2.2.3",
     "yaml": "2.3.4",
     "yargs": "17.7.2"
